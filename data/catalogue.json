@@ -8,7 +8,13 @@
   "hours": "",
   "facebook": "",
   "tiktok": "https://www.tiktok.com/@dinfotechza",
-  "reserveHours": 24
+  "reserveHours": 24,
+  "fit": {
+   "week": "09:00-17:00",
+   "sat": "09:00-16:00",
+   "sun": "09:00-14:00",
+   "every": 30
+  }
  },
  "couriers": [
   {
