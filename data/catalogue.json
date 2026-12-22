@@ -1,0 +1,658 @@
+{
+ "shop": {
+  "name": "D-Infotech",
+  "whatsapp": "27623710801",
+  "phone": "062 371 0801",
+  "email": "dinfotech.sa@gmail.com",
+  "address": "Shop E77, Springfield China Mall, 269 Inanda Road, Springfield, Durban, 4001",
+  "hours": "",
+  "facebook": "",
+  "tiktok": "https://www.tiktok.com/@dinfotechza",
+  "reserveHours": 24
+ },
+ "couriers": [
+  {
+   "id": "tcg",
+   "name": "The Courier Guy",
+   "note": "Door to door",
+   "url": "https://thecourierguy.co.za"
+  },
+  {
+   "id": "pudo",
+   "name": "Courier Guy Locker",
+   "note": "Collect from a locker near you",
+   "url": "https://thecourierguy.co.za/locker-courier-services/"
+  },
+  {
+   "id": "uber",
+   "name": "Uber Connect",
+   "note": "Same day, around Durban",
+   "url": "https://www.uber.com/za/en/ride/uber-connect/"
+  },
+  {
+   "id": "own",
+   "name": "My own courier",
+   "note": "You book, they fetch from the shop",
+   "url": ""
+  }
+ ],
+ "brands": [
+  "Samsung",
+  "Apple",
+  "Huawei",
+  "Xiaomi",
+  "Redmi",
+  "Oppo",
+  "Honor",
+  "Vivo",
+  "Tecno",
+  "Infinix",
+  "Nokia",
+  "HP",
+  "Dell",
+  "Hoco",
+  "Nesty"
+ ],
+ "categories": [
+  "Specials",
+  "Phones",
+  "Laptops",
+  "Speakers",
+  "Drones",
+  "TV and gaming",
+  "Watches",
+  "Sound",
+  "Power",
+  "Cases and guards",
+  "Gadgets",
+  "Home and security"
+ ],
+ "products": [
+  {
+   "id": "nesty-fk218",
+   "name": "Nesty FK-218 party speaker",
+   "category": "Speakers",
+   "special": true,
+   "price": 1499,
+   "line": "80W RMS tower with amber light",
+   "bonus": "Free Nesty headphones",
+   "specs": [
+    [
+     "Power",
+     "80W RMS"
+    ],
+    [
+     "Battery",
+     "Rechargeable"
+    ],
+    [
+     "Connect",
+     "Bluetooth, USB, TF card"
+    ],
+    [
+     "Radio",
+     "Built-in FM"
+    ],
+    [
+     "In the box",
+     "Remote, wired microphone"
+    ]
+   ],
+   "model": {
+    "kind": "tower"
+   }
+  },
+  {
+   "id": "nesty-gr44",
+   "name": "Nesty GR44 party speaker",
+   "category": "Speakers",
+   "special": true,
+   "price": 1499,
+   "line": "60W RMS boombox with light rings",
+   "bonus": "Free Nesty headphones",
+   "specs": [
+    [
+     "Power",
+     "60W RMS"
+    ],
+    [
+     "Battery",
+     "Rechargeable"
+    ],
+    [
+     "Connect",
+     "Bluetooth, USB, TF card"
+    ],
+    [
+     "Radio",
+     "Built-in FM"
+    ],
+    [
+     "In the box",
+     "Remote, wired microphone"
+    ]
+   ],
+   "model": {
+    "kind": "boombox"
+   }
+  },
+  {
+   "id": "i96-z9",
+   "name": "i96 TV Z9 Android box",
+   "category": "TV and gaming",
+   "special": true,
+   "price": 449,
+   "ends": "2026-12-24",
+   "line": "8K Android TV box, 25% off",
+   "specs": [
+    [
+     "Type",
+     "Android TV box"
+    ]
+   ],
+   "model": {
+    "kind": "tvbox",
+    "text": "i96 Z9"
+   }
+  },
+  {
+   "id": "retro-station",
+   "name": "Retro game station",
+   "category": "TV and gaming",
+   "special": true,
+   "price": 299,
+   "line": "Classic games, two controllers",
+   "specs": [
+    [
+     "Type",
+     "Plug and play console"
+    ]
+   ],
+   "model": {
+    "kind": "retro"
+   }
+  },
+  {
+   "id": "x5-box",
+   "name": "X5 4K Android TV box",
+   "category": "TV and gaming",
+   "special": true,
+   "price": 499,
+   "line": "Turns any TV into a smart one",
+   "specs": [
+    [
+     "Picture",
+     "4K Ultra HD"
+    ],
+    [
+     "Games",
+     "20 000 built in"
+    ]
+   ],
+   "model": {
+    "kind": "tvbox",
+    "text": "X5 4K"
+   }
+  },
+  {
+   "id": "huawei-fit",
+   "name": "Huawei Watch Fit",
+   "category": "Watches",
+   "special": true,
+   "price": null,
+   "line": "Heart rate, sleep and workouts",
+   "specs": [
+    [
+     "Tracks",
+     "Heart rate, sleep, workouts"
+    ],
+    [
+     "Water",
+     "5ATM"
+    ]
+   ],
+   "model": {
+    "kind": "watch"
+   }
+  },
+  {
+   "id": "hp-laptop",
+   "name": "HP laptop",
+   "category": "Laptops",
+   "price": null,
+   "line": "For school, work and home",
+   "model": {
+    "kind": "laptop",
+    "color": "#b4b7bc"
+   }
+  },
+  {
+   "id": "dell-laptop",
+   "name": "Dell laptop",
+   "category": "Laptops",
+   "price": null,
+   "line": "Ask for this week's models",
+   "model": {
+    "kind": "laptop",
+    "color": "#2f3136"
+   }
+  },
+  {
+   "id": "drone",
+   "name": "Camera drone",
+   "category": "Drones",
+   "price": null,
+   "line": "Fold it, pack it, fly it",
+   "model": {
+    "kind": "drone"
+   }
+  },
+  {
+   "id": "nesty-mh150",
+   "name": "Nesty MH-150 Orbit headset",
+   "category": "Sound",
+   "price": null,
+   "line": "Wireless, over the ear",
+   "model": {
+    "kind": "headphones"
+   }
+  },
+  {
+   "id": "earbuds",
+   "name": "Wireless earbuds",
+   "category": "Sound",
+   "price": null,
+   "line": "With a charging case",
+   "model": {
+    "kind": "earbuds"
+   }
+  },
+  {
+   "id": "hoco-charger",
+   "name": "Hoco charger and cable",
+   "category": "Power",
+   "price": null,
+   "line": "Pick your plug: USB-C or Lightning",
+   "model": {
+    "kind": "charger"
+   }
+  },
+  {
+   "id": "powerbank",
+   "name": "Power bank",
+   "category": "Power",
+   "price": null,
+   "line": "Load shedding ready",
+   "model": {
+    "kind": "powerbank"
+   }
+  },
+  {
+   "id": "surge",
+   "name": "Surge protector plug",
+   "category": "Power",
+   "price": null,
+   "line": "Protects what is plugged in",
+   "model": {
+    "kind": "plug"
+   }
+  },
+  {
+   "id": "case",
+   "name": "Phone case",
+   "category": "Cases and guards",
+   "price": null,
+   "line": "Ten styles, or your own name on it",
+   "go": "#cases",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17 Pro",
+    "style": "matte",
+    "color": "#151515",
+    "pattern": "circuit"
+   }
+  },
+  {
+   "id": "guard",
+   "name": "Unbreakable screen guard",
+   "category": "Cases and guards",
+   "price": null,
+   "line": "Clear, matte or matte privacy",
+   "go": "#guards",
+   "model": {
+    "kind": "guard",
+    "device": "iPhone 17",
+    "finish": "clear"
+   }
+  },
+  {
+   "id": "tablet",
+   "name": "Tablet",
+   "category": "Laptops",
+   "price": null,
+   "line": "For class, movies and kids",
+   "model": {
+    "kind": "tablet"
+   }
+  },
+  {
+   "id": "monitor",
+   "name": "Computer monitor",
+   "category": "Laptops",
+   "price": null,
+   "line": "A bigger screen for your desk",
+   "model": {
+    "kind": "monitor"
+   }
+  },
+  {
+   "id": "keyboard",
+   "name": "Light-up keyboard",
+   "category": "Gadgets",
+   "price": null,
+   "line": "Glows while you type",
+   "model": {
+    "kind": "keyboard"
+   }
+  },
+  {
+   "id": "mouse",
+   "name": "Wireless mouse",
+   "category": "Gadgets",
+   "price": null,
+   "line": "Small, quiet, no cable",
+   "model": {
+    "kind": "mouse"
+   }
+  },
+  {
+   "id": "flash",
+   "name": "Flash drive",
+   "category": "Gadgets",
+   "price": null,
+   "line": "Take your files with you",
+   "model": {
+    "kind": "flash"
+   }
+  },
+  {
+   "id": "sd",
+   "name": "Memory card",
+   "category": "Gadgets",
+   "price": null,
+   "line": "More space for phones and cameras",
+   "model": {
+    "kind": "sdcard"
+   }
+  },
+  {
+   "id": "ringlight",
+   "name": "Ring light and stand",
+   "category": "Gadgets",
+   "price": null,
+   "line": "Better light for your videos",
+   "model": {
+    "kind": "ringlight"
+   }
+  },
+  {
+   "id": "mic",
+   "name": "Clip-on wireless mics",
+   "category": "Gadgets",
+   "price": null,
+   "line": "Clear sound for TikTok",
+   "model": {
+    "kind": "mic"
+   }
+  },
+  {
+   "id": "holder",
+   "name": "Car phone holder",
+   "category": "Gadgets",
+   "price": null,
+   "line": "Sticks to your dashboard",
+   "model": {
+    "kind": "holder"
+   }
+  },
+  {
+   "id": "gamepad",
+   "name": "Game controller",
+   "category": "TV and gaming",
+   "price": null,
+   "line": "For phone, TV and PC",
+   "model": {
+    "kind": "gamepad"
+   }
+  },
+  {
+   "id": "pad",
+   "name": "Wireless charger",
+   "category": "Power",
+   "price": null,
+   "line": "Put it down, it charges",
+   "model": {
+    "kind": "pad"
+   }
+  },
+  {
+   "id": "cable",
+   "name": "Fast charging cable",
+   "category": "Power",
+   "price": null,
+   "line": "USB-C, Lightning or Micro",
+   "model": {
+    "kind": "cable"
+   }
+  },
+  {
+   "id": "carcharger",
+   "name": "Car charger",
+   "category": "Power",
+   "price": null,
+   "line": "Two ports for the road",
+   "model": {
+    "kind": "carcharger"
+   }
+  },
+  {
+   "id": "cctv",
+   "name": "Security camera",
+   "category": "Home and security",
+   "price": null,
+   "line": "See home from your phone",
+   "model": {
+    "kind": "cctv"
+   }
+  },
+  {
+   "id": "router",
+   "name": "WiFi router",
+   "category": "Home and security",
+   "price": null,
+   "line": "Better signal in every room",
+   "model": {
+    "kind": "router"
+   }
+  },
+  {
+   "id": "bulb",
+   "name": "Rechargeable bulb",
+   "category": "Home and security",
+   "price": null,
+   "line": "Stays on in load shedding",
+   "model": {
+    "kind": "bulb"
+   }
+  }
+ ],
+ "cases": {
+  "styles": [
+   {
+    "id": "clear",
+    "name": "Clear",
+    "price": null
+   },
+   {
+    "id": "matte",
+    "name": "Matte",
+    "price": null
+   },
+   {
+    "id": "rugged",
+    "name": "Rugged",
+    "price": null
+   },
+   {
+    "id": "ring",
+    "name": "Magnetic ring",
+    "price": null
+   },
+   {
+    "id": "leather",
+    "name": "Leather",
+    "price": null
+   },
+   {
+    "id": "carbon",
+    "name": "Carbon",
+    "price": null
+   },
+   {
+    "id": "glitter",
+    "name": "Glitter",
+    "price": null
+   },
+   {
+    "id": "card",
+    "name": "Card holder",
+    "price": null
+   },
+   {
+    "id": "stand",
+    "name": "Finger ring",
+    "price": null
+   },
+   {
+    "id": "wallet",
+    "name": "Wallet",
+    "price": null
+   }
+  ],
+  "colors": [
+   [
+    "Black",
+    "#141414"
+   ],
+   [
+    "Gold",
+    "#e9a915"
+   ],
+   [
+    "White",
+    "#f1efe9"
+   ],
+   [
+    "Red",
+    "#b9201d"
+   ],
+   [
+    "Navy",
+    "#17305e"
+   ],
+   [
+    "Green",
+    "#1f4a37"
+   ],
+   [
+    "Lilac",
+    "#a99bd0"
+   ],
+   [
+    "Pink",
+    "#e88fae"
+   ],
+   [
+    "Orange",
+    "#e0651d"
+   ],
+   [
+    "Sky",
+    "#7fb4da"
+   ],
+   [
+    "Brown",
+    "#6b4226"
+   ]
+  ],
+  "patterns": [
+   [
+    "None",
+    ""
+   ],
+   [
+    "Circuit",
+    "circuit"
+   ],
+   [
+    "Waves",
+    "waves"
+   ],
+   [
+    "Check",
+    "check"
+   ],
+   [
+    "Marble",
+    "marble"
+   ],
+   [
+    "Stripes",
+    "stripes"
+   ],
+   [
+    "Shweshwe",
+    "shwe"
+   ],
+   [
+    "Stars",
+    "stars"
+   ],
+   [
+    "Camo",
+    "camo"
+   ]
+  ]
+ },
+ "guards": [
+  {
+   "id": "clear",
+   "name": "Clear",
+   "line": "Bright and sharp, like nothing is there.",
+   "price": null
+  },
+  {
+   "id": "matte",
+   "name": "Matte",
+   "line": "Less glare. Smooth under your thumb.",
+   "price": null
+  },
+  {
+   "id": "privacy",
+   "name": "Matte privacy",
+   "line": "You see it. The person next to you does not.",
+   "price": null
+  }
+ ],
+ "repairs": [
+  "Cracked screen",
+  "Battery",
+  "Charging port",
+  "Camera",
+  "Water damage",
+  "Speaker or mic",
+  "Laptop repair",
+  "Something else"
+ ],
+ "phones": {}
+}
