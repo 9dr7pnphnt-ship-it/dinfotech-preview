@@ -71,8 +71,7 @@
   "Sound",
   "Power",
   "Screen protectors",
-  "Gadgets",
-  "Home and security"
+  "Gadgets"
  ],
  "products": [
   {
@@ -465,7 +464,7 @@
   {
    "id": "cctv",
    "name": "Security camera",
-   "category": "Home and security",
+   "category": "Gadgets",
    "price": null,
    "line": "See home from your phone",
    "model": {
@@ -475,7 +474,7 @@
   {
    "id": "router",
    "name": "WiFi router",
-   "category": "Home and security",
+   "category": "Gadgets",
    "price": null,
    "line": "Better signal in every room",
    "model": {
@@ -485,7 +484,7 @@
   {
    "id": "bulb",
    "name": "Rechargeable bulb",
-   "category": "Home and security",
+   "category": "Gadgets",
    "price": null,
    "line": "Stays on in load shedding",
    "model": {
