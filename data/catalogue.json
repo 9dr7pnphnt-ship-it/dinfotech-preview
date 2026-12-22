@@ -56,6 +56,7 @@
  "categories": [
   "Specials",
   "Phones",
+  "Covers",
   "Laptops",
   "Speakers",
   "Drones",
@@ -63,7 +64,7 @@
   "Watches",
   "Sound",
   "Power",
-  "Cases and guards",
+  "Screen guards",
   "Gadgets",
   "Home and security"
  ],
@@ -299,8 +300,8 @@
   },
   {
    "id": "case",
-   "name": "Phone case",
-   "category": "Cases and guards",
+   "name": "Make your own cover",
+   "category": "Covers",
    "price": null,
    "line": "Ten styles, or your own name on it",
    "go": "#cases",
@@ -315,7 +316,7 @@
   {
    "id": "guard",
    "name": "Unbreakable screen guard",
-   "category": "Cases and guards",
+   "category": "Screen guards",
    "price": null,
    "line": "Clear, matte or matte privacy",
    "go": "#guards",
@@ -483,6 +484,1414 @@
    "line": "Stays on in load shedding",
    "model": {
     "kind": "bulb"
+   }
+  },
+  {
+   "id": "cover-clear-cover-iphone-17-pro-max",
+   "name": "Clear cover",
+   "category": "Covers",
+   "fits": "iPhone 17 Pro Max",
+   "price": 99,
+   "sample": true,
+   "line": "For iPhone 17 Pro Max",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17 Pro Max",
+    "style": "clear",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-rugged-cover-iphone-17",
+   "name": "Black rugged cover",
+   "category": "Covers",
+   "fits": "iPhone 17",
+   "price": 199,
+   "sample": true,
+   "line": "For iPhone 17",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17",
+    "style": "rugged",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-brown-leather-cover-iphone-16-pro",
+   "name": "Brown leather cover",
+   "category": "Covers",
+   "fits": "iPhone 16 Pro",
+   "price": 209,
+   "sample": true,
+   "line": "For iPhone 16 Pro",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16 Pro",
+    "style": "leather",
+    "color": "#6b4226",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-pink-glitter-cover-iphone-16",
+   "name": "Pink glitter cover",
+   "category": "Covers",
+   "fits": "iPhone 16",
+   "price": 129,
+   "sample": true,
+   "line": "For iPhone 16",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16",
+    "style": "glitter",
+    "color": "#e88fae",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-carbon-cover-iphone-15",
+   "name": "Carbon cover",
+   "category": "Covers",
+   "fits": "iPhone 15",
+   "price": 159,
+   "sample": true,
+   "line": "For iPhone 15",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 15",
+    "style": "carbon",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-wallet-cover-iphone-14",
+   "name": "Black wallet cover",
+   "category": "Covers",
+   "fits": "iPhone 14",
+   "price": 189,
+   "sample": true,
+   "line": "For iPhone 14",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 14",
+    "style": "wallet",
+    "color": "#1b1b1d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-magnetic-ring-cover-iphone-13",
+   "name": "Magnetic ring cover",
+   "category": "Covers",
+   "fits": "iPhone 13",
+   "price": 199,
+   "sample": true,
+   "line": "For iPhone 13",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 13",
+    "style": "ring",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-red-finger-ring-cover-iphone-11",
+   "name": "Red finger ring cover",
+   "category": "Covers",
+   "fits": "iPhone 11",
+   "price": 159,
+   "sample": true,
+   "line": "For iPhone 11",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 11",
+    "style": "stand",
+    "color": "#b9201d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-navy-card-holder-cover-galaxy-s25-ultra",
+   "name": "Navy card holder cover",
+   "category": "Covers",
+   "fits": "Galaxy S25 Ultra",
+   "price": 199,
+   "sample": true,
+   "line": "For Galaxy S25 Ultra",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S25 Ultra",
+    "style": "card",
+    "color": "#17305e",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-marble-cover-galaxy-s24",
+   "name": "Marble cover",
+   "category": "Covers",
+   "fits": "Galaxy S24",
+   "price": 159,
+   "sample": true,
+   "line": "For Galaxy S24",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S24",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "marble"
+   }
+  },
+  {
+   "id": "cover-gold-circuit-cover-galaxy-a56",
+   "name": "Gold circuit cover",
+   "category": "Covers",
+   "fits": "Galaxy A56",
+   "price": 139,
+   "sample": true,
+   "line": "For Galaxy A56",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A56",
+    "style": "matte",
+    "color": "#e9a915",
+    "pattern": "circuit"
+   }
+  },
+  {
+   "id": "cover-navy-waves-cover-galaxy-a36",
+   "name": "Navy waves cover",
+   "category": "Covers",
+   "fits": "Galaxy A36",
+   "price": 129,
+   "sample": true,
+   "line": "For Galaxy A36",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A36",
+    "style": "matte",
+    "color": "#17305e",
+    "pattern": "waves"
+   }
+  },
+  {
+   "id": "cover-green-shweshwe-cover-galaxy-a26",
+   "name": "Green shweshwe cover",
+   "category": "Covers",
+   "fits": "Galaxy A26",
+   "price": 169,
+   "sample": true,
+   "line": "For Galaxy A26",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A26",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "shwe"
+   }
+  },
+  {
+   "id": "cover-camo-cover-huawei-pura-80",
+   "name": "Camo cover",
+   "category": "Covers",
+   "fits": "Huawei Pura 80",
+   "price": 169,
+   "sample": true,
+   "line": "For Huawei Pura 80",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Pura 80",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "camo"
+   }
+  },
+  {
+   "id": "cover-lilac-stars-cover-huawei-nova-y61",
+   "name": "Lilac stars cover",
+   "category": "Covers",
+   "fits": "Huawei Nova Y61",
+   "price": 169,
+   "sample": true,
+   "line": "For Huawei Nova Y61",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Nova Y61",
+    "style": "matte",
+    "color": "#a99bd0",
+    "pattern": "stars"
+   }
+  },
+  {
+   "id": "cover-sky-blue-cover-redmi-15c",
+   "name": "Sky blue cover",
+   "category": "Covers",
+   "fits": "Redmi 15C",
+   "price": 139,
+   "sample": true,
+   "line": "For Redmi 15C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 15C",
+    "style": "matte",
+    "color": "#7fb4da",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-orange-check-cover-redmi-13c",
+   "name": "Orange check cover",
+   "category": "Covers",
+   "fits": "Redmi 13C",
+   "price": 119,
+   "sample": true,
+   "line": "For Redmi 13C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 13C",
+    "style": "matte",
+    "color": "#e0651d",
+    "pattern": "check"
+   }
+  },
+  {
+   "id": "cover-white-stripes-cover-oppo-a18",
+   "name": "White stripes cover",
+   "category": "Covers",
+   "fits": "Oppo A18",
+   "price": 139,
+   "sample": true,
+   "line": "For Oppo A18",
+   "model": {
+    "kind": "case",
+    "device": "Oppo A18",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "stripes"
+   }
+  },
+  {
+   "id": "cover-clear-cover-honor-x9c",
+   "name": "Clear cover",
+   "category": "Covers",
+   "fits": "Honor X9c",
+   "price": 79,
+   "sample": true,
+   "line": "For Honor X9c",
+   "model": {
+    "kind": "case",
+    "device": "Honor X9c",
+    "style": "clear",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-rugged-cover-tecno-spark-40",
+   "name": "Black rugged cover",
+   "category": "Covers",
+   "fits": "Tecno Spark 40",
+   "price": 219,
+   "sample": true,
+   "line": "For Tecno Spark 40",
+   "model": {
+    "kind": "case",
+    "device": "Tecno Spark 40",
+    "style": "rugged",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-brown-leather-cover-vivo-y29",
+   "name": "Brown leather cover",
+   "category": "Covers",
+   "fits": "Vivo Y29",
+   "price": 199,
+   "sample": true,
+   "line": "For Vivo Y29",
+   "model": {
+    "kind": "case",
+    "device": "Vivo Y29",
+    "style": "leather",
+    "color": "#6b4226",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-pink-glitter-cover-infinix-hot-50",
+   "name": "Pink glitter cover",
+   "category": "Covers",
+   "fits": "Infinix Hot 50",
+   "price": 179,
+   "sample": true,
+   "line": "For Infinix Hot 50",
+   "model": {
+    "kind": "case",
+    "device": "Infinix Hot 50",
+    "style": "glitter",
+    "color": "#e88fae",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-carbon-cover-iphone-17-pro-max",
+   "name": "Carbon cover",
+   "category": "Covers",
+   "fits": "iPhone 17 Pro Max",
+   "price": 159,
+   "sample": true,
+   "line": "For iPhone 17 Pro Max",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17 Pro Max",
+    "style": "carbon",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-wallet-cover-iphone-17",
+   "name": "Black wallet cover",
+   "category": "Covers",
+   "fits": "iPhone 17",
+   "price": 239,
+   "sample": true,
+   "line": "For iPhone 17",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17",
+    "style": "wallet",
+    "color": "#1b1b1d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-magnetic-ring-cover-iphone-16-pro",
+   "name": "Magnetic ring cover",
+   "category": "Covers",
+   "fits": "iPhone 16 Pro",
+   "price": 179,
+   "sample": true,
+   "line": "For iPhone 16 Pro",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16 Pro",
+    "style": "ring",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-red-finger-ring-cover-iphone-16",
+   "name": "Red finger ring cover",
+   "category": "Covers",
+   "fits": "iPhone 16",
+   "price": 149,
+   "sample": true,
+   "line": "For iPhone 16",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16",
+    "style": "stand",
+    "color": "#b9201d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-navy-card-holder-cover-iphone-15",
+   "name": "Navy card holder cover",
+   "category": "Covers",
+   "fits": "iPhone 15",
+   "price": 179,
+   "sample": true,
+   "line": "For iPhone 15",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 15",
+    "style": "card",
+    "color": "#17305e",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-marble-cover-iphone-14",
+   "name": "Marble cover",
+   "category": "Covers",
+   "fits": "iPhone 14",
+   "price": 119,
+   "sample": true,
+   "line": "For iPhone 14",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 14",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "marble"
+   }
+  },
+  {
+   "id": "cover-gold-circuit-cover-iphone-13",
+   "name": "Gold circuit cover",
+   "category": "Covers",
+   "fits": "iPhone 13",
+   "price": 129,
+   "sample": true,
+   "line": "For iPhone 13",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 13",
+    "style": "matte",
+    "color": "#e9a915",
+    "pattern": "circuit"
+   }
+  },
+  {
+   "id": "cover-navy-waves-cover-iphone-11",
+   "name": "Navy waves cover",
+   "category": "Covers",
+   "fits": "iPhone 11",
+   "price": 159,
+   "sample": true,
+   "line": "For iPhone 11",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 11",
+    "style": "matte",
+    "color": "#17305e",
+    "pattern": "waves"
+   }
+  },
+  {
+   "id": "cover-green-shweshwe-cover-galaxy-s25-ultra",
+   "name": "Green shweshwe cover",
+   "category": "Covers",
+   "fits": "Galaxy S25 Ultra",
+   "price": 149,
+   "sample": true,
+   "line": "For Galaxy S25 Ultra",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S25 Ultra",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "shwe"
+   }
+  },
+  {
+   "id": "cover-camo-cover-galaxy-s24",
+   "name": "Camo cover",
+   "category": "Covers",
+   "fits": "Galaxy S24",
+   "price": 159,
+   "sample": true,
+   "line": "For Galaxy S24",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S24",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "camo"
+   }
+  },
+  {
+   "id": "cover-lilac-stars-cover-galaxy-a56",
+   "name": "Lilac stars cover",
+   "category": "Covers",
+   "fits": "Galaxy A56",
+   "price": 149,
+   "sample": true,
+   "line": "For Galaxy A56",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A56",
+    "style": "matte",
+    "color": "#a99bd0",
+    "pattern": "stars"
+   }
+  },
+  {
+   "id": "cover-sky-blue-cover-galaxy-a36",
+   "name": "Sky blue cover",
+   "category": "Covers",
+   "fits": "Galaxy A36",
+   "price": 109,
+   "sample": true,
+   "line": "For Galaxy A36",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A36",
+    "style": "matte",
+    "color": "#7fb4da",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-orange-check-cover-galaxy-a26",
+   "name": "Orange check cover",
+   "category": "Covers",
+   "fits": "Galaxy A26",
+   "price": 129,
+   "sample": true,
+   "line": "For Galaxy A26",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A26",
+    "style": "matte",
+    "color": "#e0651d",
+    "pattern": "check"
+   }
+  },
+  {
+   "id": "cover-white-stripes-cover-huawei-pura-80",
+   "name": "White stripes cover",
+   "category": "Covers",
+   "fits": "Huawei Pura 80",
+   "price": 129,
+   "sample": true,
+   "line": "For Huawei Pura 80",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Pura 80",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "stripes"
+   }
+  },
+  {
+   "id": "cover-clear-cover-huawei-nova-y61",
+   "name": "Clear cover",
+   "category": "Covers",
+   "fits": "Huawei Nova Y61",
+   "price": 79,
+   "sample": true,
+   "line": "For Huawei Nova Y61",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Nova Y61",
+    "style": "clear",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-rugged-cover-redmi-15c",
+   "name": "Black rugged cover",
+   "category": "Covers",
+   "fits": "Redmi 15C",
+   "price": 159,
+   "sample": true,
+   "line": "For Redmi 15C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 15C",
+    "style": "rugged",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-brown-leather-cover-redmi-13c",
+   "name": "Brown leather cover",
+   "category": "Covers",
+   "fits": "Redmi 13C",
+   "price": 209,
+   "sample": true,
+   "line": "For Redmi 13C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 13C",
+    "style": "leather",
+    "color": "#6b4226",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-pink-glitter-cover-oppo-a18",
+   "name": "Pink glitter cover",
+   "category": "Covers",
+   "fits": "Oppo A18",
+   "price": 169,
+   "sample": true,
+   "line": "For Oppo A18",
+   "model": {
+    "kind": "case",
+    "device": "Oppo A18",
+    "style": "glitter",
+    "color": "#e88fae",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-carbon-cover-honor-x9c",
+   "name": "Carbon cover",
+   "category": "Covers",
+   "fits": "Honor X9c",
+   "price": 189,
+   "sample": true,
+   "line": "For Honor X9c",
+   "model": {
+    "kind": "case",
+    "device": "Honor X9c",
+    "style": "carbon",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-wallet-cover-tecno-spark-40",
+   "name": "Black wallet cover",
+   "category": "Covers",
+   "fits": "Tecno Spark 40",
+   "price": 249,
+   "sample": true,
+   "line": "For Tecno Spark 40",
+   "model": {
+    "kind": "case",
+    "device": "Tecno Spark 40",
+    "style": "wallet",
+    "color": "#1b1b1d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-magnetic-ring-cover-vivo-y29",
+   "name": "Magnetic ring cover",
+   "category": "Covers",
+   "fits": "Vivo Y29",
+   "price": 169,
+   "sample": true,
+   "line": "For Vivo Y29",
+   "model": {
+    "kind": "case",
+    "device": "Vivo Y29",
+    "style": "ring",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-red-finger-ring-cover-infinix-hot-50",
+   "name": "Red finger ring cover",
+   "category": "Covers",
+   "fits": "Infinix Hot 50",
+   "price": 129,
+   "sample": true,
+   "line": "For Infinix Hot 50",
+   "model": {
+    "kind": "case",
+    "device": "Infinix Hot 50",
+    "style": "stand",
+    "color": "#b9201d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-navy-card-holder-cover-iphone-17-pro-max",
+   "name": "Navy card holder cover",
+   "category": "Covers",
+   "fits": "iPhone 17 Pro Max",
+   "price": 219,
+   "sample": true,
+   "line": "For iPhone 17 Pro Max",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17 Pro Max",
+    "style": "card",
+    "color": "#17305e",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-marble-cover-iphone-17",
+   "name": "Marble cover",
+   "category": "Covers",
+   "fits": "iPhone 17",
+   "price": 169,
+   "sample": true,
+   "line": "For iPhone 17",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "marble"
+   }
+  },
+  {
+   "id": "cover-gold-circuit-cover-iphone-16-pro",
+   "name": "Gold circuit cover",
+   "category": "Covers",
+   "fits": "iPhone 16 Pro",
+   "price": 179,
+   "sample": true,
+   "line": "For iPhone 16 Pro",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16 Pro",
+    "style": "matte",
+    "color": "#e9a915",
+    "pattern": "circuit"
+   }
+  },
+  {
+   "id": "cover-navy-waves-cover-iphone-16",
+   "name": "Navy waves cover",
+   "category": "Covers",
+   "fits": "iPhone 16",
+   "price": 129,
+   "sample": true,
+   "line": "For iPhone 16",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16",
+    "style": "matte",
+    "color": "#17305e",
+    "pattern": "waves"
+   }
+  },
+  {
+   "id": "cover-green-shweshwe-cover-iphone-15",
+   "name": "Green shweshwe cover",
+   "category": "Covers",
+   "fits": "iPhone 15",
+   "price": 179,
+   "sample": true,
+   "line": "For iPhone 15",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 15",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "shwe"
+   }
+  },
+  {
+   "id": "cover-camo-cover-iphone-14",
+   "name": "Camo cover",
+   "category": "Covers",
+   "fits": "iPhone 14",
+   "price": 139,
+   "sample": true,
+   "line": "For iPhone 14",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 14",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "camo"
+   }
+  },
+  {
+   "id": "cover-lilac-stars-cover-iphone-13",
+   "name": "Lilac stars cover",
+   "category": "Covers",
+   "fits": "iPhone 13",
+   "price": 119,
+   "sample": true,
+   "line": "For iPhone 13",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 13",
+    "style": "matte",
+    "color": "#a99bd0",
+    "pattern": "stars"
+   }
+  },
+  {
+   "id": "cover-sky-blue-cover-iphone-11",
+   "name": "Sky blue cover",
+   "category": "Covers",
+   "fits": "iPhone 11",
+   "price": 99,
+   "sample": true,
+   "line": "For iPhone 11",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 11",
+    "style": "matte",
+    "color": "#7fb4da",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-orange-check-cover-galaxy-s25-ultra",
+   "name": "Orange check cover",
+   "category": "Covers",
+   "fits": "Galaxy S25 Ultra",
+   "price": 159,
+   "sample": true,
+   "line": "For Galaxy S25 Ultra",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S25 Ultra",
+    "style": "matte",
+    "color": "#e0651d",
+    "pattern": "check"
+   }
+  },
+  {
+   "id": "cover-white-stripes-cover-galaxy-s24",
+   "name": "White stripes cover",
+   "category": "Covers",
+   "fits": "Galaxy S24",
+   "price": 149,
+   "sample": true,
+   "line": "For Galaxy S24",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S24",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "stripes"
+   }
+  },
+  {
+   "id": "cover-clear-cover-galaxy-a56",
+   "name": "Clear cover",
+   "category": "Covers",
+   "fits": "Galaxy A56",
+   "price": 79,
+   "sample": true,
+   "line": "For Galaxy A56",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A56",
+    "style": "clear",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-rugged-cover-galaxy-a36",
+   "name": "Black rugged cover",
+   "category": "Covers",
+   "fits": "Galaxy A36",
+   "price": 159,
+   "sample": true,
+   "line": "For Galaxy A36",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A36",
+    "style": "rugged",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-brown-leather-cover-galaxy-a26",
+   "name": "Brown leather cover",
+   "category": "Covers",
+   "fits": "Galaxy A26",
+   "price": 219,
+   "sample": true,
+   "line": "For Galaxy A26",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A26",
+    "style": "leather",
+    "color": "#6b4226",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-pink-glitter-cover-huawei-pura-80",
+   "name": "Pink glitter cover",
+   "category": "Covers",
+   "fits": "Huawei Pura 80",
+   "price": 149,
+   "sample": true,
+   "line": "For Huawei Pura 80",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Pura 80",
+    "style": "glitter",
+    "color": "#e88fae",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-carbon-cover-huawei-nova-y61",
+   "name": "Carbon cover",
+   "category": "Covers",
+   "fits": "Huawei Nova Y61",
+   "price": 199,
+   "sample": true,
+   "line": "For Huawei Nova Y61",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Nova Y61",
+    "style": "carbon",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-wallet-cover-redmi-15c",
+   "name": "Black wallet cover",
+   "category": "Covers",
+   "fits": "Redmi 15C",
+   "price": 189,
+   "sample": true,
+   "line": "For Redmi 15C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 15C",
+    "style": "wallet",
+    "color": "#1b1b1d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-magnetic-ring-cover-redmi-13c",
+   "name": "Magnetic ring cover",
+   "category": "Covers",
+   "fits": "Redmi 13C",
+   "price": 209,
+   "sample": true,
+   "line": "For Redmi 13C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 13C",
+    "style": "ring",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-red-finger-ring-cover-oppo-a18",
+   "name": "Red finger ring cover",
+   "category": "Covers",
+   "fits": "Oppo A18",
+   "price": 169,
+   "sample": true,
+   "line": "For Oppo A18",
+   "model": {
+    "kind": "case",
+    "device": "Oppo A18",
+    "style": "stand",
+    "color": "#b9201d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-navy-card-holder-cover-honor-x9c",
+   "name": "Navy card holder cover",
+   "category": "Covers",
+   "fits": "Honor X9c",
+   "price": 159,
+   "sample": true,
+   "line": "For Honor X9c",
+   "model": {
+    "kind": "case",
+    "device": "Honor X9c",
+    "style": "card",
+    "color": "#17305e",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-marble-cover-tecno-spark-40",
+   "name": "Marble cover",
+   "category": "Covers",
+   "fits": "Tecno Spark 40",
+   "price": 149,
+   "sample": true,
+   "line": "For Tecno Spark 40",
+   "model": {
+    "kind": "case",
+    "device": "Tecno Spark 40",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "marble"
+   }
+  },
+  {
+   "id": "cover-gold-circuit-cover-vivo-y29",
+   "name": "Gold circuit cover",
+   "category": "Covers",
+   "fits": "Vivo Y29",
+   "price": 169,
+   "sample": true,
+   "line": "For Vivo Y29",
+   "model": {
+    "kind": "case",
+    "device": "Vivo Y29",
+    "style": "matte",
+    "color": "#e9a915",
+    "pattern": "circuit"
+   }
+  },
+  {
+   "id": "cover-navy-waves-cover-infinix-hot-50",
+   "name": "Navy waves cover",
+   "category": "Covers",
+   "fits": "Infinix Hot 50",
+   "price": 159,
+   "sample": true,
+   "line": "For Infinix Hot 50",
+   "model": {
+    "kind": "case",
+    "device": "Infinix Hot 50",
+    "style": "matte",
+    "color": "#17305e",
+    "pattern": "waves"
+   }
+  },
+  {
+   "id": "cover-green-shweshwe-cover-iphone-17-pro-max",
+   "name": "Green shweshwe cover",
+   "category": "Covers",
+   "fits": "iPhone 17 Pro Max",
+   "price": 169,
+   "sample": true,
+   "line": "For iPhone 17 Pro Max",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17 Pro Max",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "shwe"
+   }
+  },
+  {
+   "id": "cover-camo-cover-iphone-17",
+   "name": "Camo cover",
+   "category": "Covers",
+   "fits": "iPhone 17",
+   "price": 129,
+   "sample": true,
+   "line": "For iPhone 17",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 17",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "camo"
+   }
+  },
+  {
+   "id": "cover-lilac-stars-cover-iphone-16-pro",
+   "name": "Lilac stars cover",
+   "category": "Covers",
+   "fits": "iPhone 16 Pro",
+   "price": 129,
+   "sample": true,
+   "line": "For iPhone 16 Pro",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16 Pro",
+    "style": "matte",
+    "color": "#a99bd0",
+    "pattern": "stars"
+   }
+  },
+  {
+   "id": "cover-sky-blue-cover-iphone-16",
+   "name": "Sky blue cover",
+   "category": "Covers",
+   "fits": "iPhone 16",
+   "price": 139,
+   "sample": true,
+   "line": "For iPhone 16",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 16",
+    "style": "matte",
+    "color": "#7fb4da",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-orange-check-cover-iphone-15",
+   "name": "Orange check cover",
+   "category": "Covers",
+   "fits": "iPhone 15",
+   "price": 149,
+   "sample": true,
+   "line": "For iPhone 15",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 15",
+    "style": "matte",
+    "color": "#e0651d",
+    "pattern": "check"
+   }
+  },
+  {
+   "id": "cover-white-stripes-cover-iphone-14",
+   "name": "White stripes cover",
+   "category": "Covers",
+   "fits": "iPhone 14",
+   "price": 149,
+   "sample": true,
+   "line": "For iPhone 14",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 14",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "stripes"
+   }
+  },
+  {
+   "id": "cover-clear-cover-iphone-13",
+   "name": "Clear cover",
+   "category": "Covers",
+   "fits": "iPhone 13",
+   "price": 89,
+   "sample": true,
+   "line": "For iPhone 13",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 13",
+    "style": "clear",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-rugged-cover-iphone-11",
+   "name": "Black rugged cover",
+   "category": "Covers",
+   "fits": "iPhone 11",
+   "price": 209,
+   "sample": true,
+   "line": "For iPhone 11",
+   "model": {
+    "kind": "case",
+    "device": "iPhone 11",
+    "style": "rugged",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-brown-leather-cover-galaxy-s25-ultra",
+   "name": "Brown leather cover",
+   "category": "Covers",
+   "fits": "Galaxy S25 Ultra",
+   "price": 179,
+   "sample": true,
+   "line": "For Galaxy S25 Ultra",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S25 Ultra",
+    "style": "leather",
+    "color": "#6b4226",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-pink-glitter-cover-galaxy-s24",
+   "name": "Pink glitter cover",
+   "category": "Covers",
+   "fits": "Galaxy S24",
+   "price": 119,
+   "sample": true,
+   "line": "For Galaxy S24",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy S24",
+    "style": "glitter",
+    "color": "#e88fae",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-carbon-cover-galaxy-a56",
+   "name": "Carbon cover",
+   "category": "Covers",
+   "fits": "Galaxy A56",
+   "price": 149,
+   "sample": true,
+   "line": "For Galaxy A56",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A56",
+    "style": "carbon",
+    "color": "#141414",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-black-wallet-cover-galaxy-a36",
+   "name": "Black wallet cover",
+   "category": "Covers",
+   "fits": "Galaxy A36",
+   "price": 249,
+   "sample": true,
+   "line": "For Galaxy A36",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A36",
+    "style": "wallet",
+    "color": "#1b1b1d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-magnetic-ring-cover-galaxy-a26",
+   "name": "Magnetic ring cover",
+   "category": "Covers",
+   "fits": "Galaxy A26",
+   "price": 159,
+   "sample": true,
+   "line": "For Galaxy A26",
+   "model": {
+    "kind": "case",
+    "device": "Galaxy A26",
+    "style": "ring",
+    "color": "#ffffff",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-red-finger-ring-cover-huawei-pura-80",
+   "name": "Red finger ring cover",
+   "category": "Covers",
+   "fits": "Huawei Pura 80",
+   "price": 179,
+   "sample": true,
+   "line": "For Huawei Pura 80",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Pura 80",
+    "style": "stand",
+    "color": "#b9201d",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-navy-card-holder-cover-huawei-nova-y61",
+   "name": "Navy card holder cover",
+   "category": "Covers",
+   "fits": "Huawei Nova Y61",
+   "price": 179,
+   "sample": true,
+   "line": "For Huawei Nova Y61",
+   "model": {
+    "kind": "case",
+    "device": "Huawei Nova Y61",
+    "style": "card",
+    "color": "#17305e",
+    "pattern": ""
+   }
+  },
+  {
+   "id": "cover-marble-cover-redmi-15c",
+   "name": "Marble cover",
+   "category": "Covers",
+   "fits": "Redmi 15C",
+   "price": 149,
+   "sample": true,
+   "line": "For Redmi 15C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 15C",
+    "style": "matte",
+    "color": "#f1efe9",
+    "pattern": "marble"
+   }
+  },
+  {
+   "id": "cover-gold-circuit-cover-redmi-13c",
+   "name": "Gold circuit cover",
+   "category": "Covers",
+   "fits": "Redmi 13C",
+   "price": 129,
+   "sample": true,
+   "line": "For Redmi 13C",
+   "model": {
+    "kind": "case",
+    "device": "Redmi 13C",
+    "style": "matte",
+    "color": "#e9a915",
+    "pattern": "circuit"
+   }
+  },
+  {
+   "id": "cover-navy-waves-cover-oppo-a18",
+   "name": "Navy waves cover",
+   "category": "Covers",
+   "fits": "Oppo A18",
+   "price": 139,
+   "sample": true,
+   "line": "For Oppo A18",
+   "model": {
+    "kind": "case",
+    "device": "Oppo A18",
+    "style": "matte",
+    "color": "#17305e",
+    "pattern": "waves"
+   }
+  },
+  {
+   "id": "cover-green-shweshwe-cover-honor-x9c",
+   "name": "Green shweshwe cover",
+   "category": "Covers",
+   "fits": "Honor X9c",
+   "price": 169,
+   "sample": true,
+   "line": "For Honor X9c",
+   "model": {
+    "kind": "case",
+    "device": "Honor X9c",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "shwe"
+   }
+  },
+  {
+   "id": "cover-camo-cover-tecno-spark-40",
+   "name": "Camo cover",
+   "category": "Covers",
+   "fits": "Tecno Spark 40",
+   "price": 159,
+   "sample": true,
+   "line": "For Tecno Spark 40",
+   "model": {
+    "kind": "case",
+    "device": "Tecno Spark 40",
+    "style": "matte",
+    "color": "#1f4a37",
+    "pattern": "camo"
+   }
+  },
+  {
+   "id": "cover-lilac-stars-cover-vivo-y29",
+   "name": "Lilac stars cover",
+   "category": "Covers",
+   "fits": "Vivo Y29",
+   "price": 169,
+   "sample": true,
+   "line": "For Vivo Y29",
+   "model": {
+    "kind": "case",
+    "device": "Vivo Y29",
+    "style": "matte",
+    "color": "#a99bd0",
+    "pattern": "stars"
+   }
+  },
+  {
+   "id": "cover-sky-blue-cover-infinix-hot-50",
+   "name": "Sky blue cover",
+   "category": "Covers",
+   "fits": "Infinix Hot 50",
+   "price": 129,
+   "sample": true,
+   "line": "For Infinix Hot 50",
+   "model": {
+    "kind": "case",
+    "device": "Infinix Hot 50",
+    "style": "matte",
+    "color": "#7fb4da",
+    "pattern": ""
    }
   }
  ],
