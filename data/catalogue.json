@@ -64,7 +64,7 @@
   "Watches",
   "Sound",
   "Power",
-  "Screen guards",
+  "Screen protectors",
   "Gadgets",
   "Home and security"
  ],
@@ -315,10 +315,10 @@
   },
   {
    "id": "guard",
-   "name": "Unbreakable screen guard",
-   "category": "Screen guards",
+   "name": "Unbreakable screen protector",
+   "category": "Screen protectors",
    "price": null,
-   "line": "Clear, matte or matte privacy",
+   "line": "Clear, matte or matte privacy. We can fit it for you.",
    "go": "#guards",
    "model": {
     "kind": "guard",
@@ -1900,52 +1900,62 @@
    {
     "id": "clear",
     "name": "Clear",
-    "price": null
+    "price": null,
+    "guess": 99
    },
    {
     "id": "matte",
     "name": "Matte",
-    "price": null
+    "price": null,
+    "guess": 129
    },
    {
     "id": "rugged",
     "name": "Rugged",
-    "price": null
+    "price": null,
+    "guess": 189
    },
    {
     "id": "ring",
     "name": "Magnetic ring",
-    "price": null
+    "price": null,
+    "guess": 199
    },
    {
     "id": "leather",
     "name": "Leather",
-    "price": null
+    "price": null,
+    "guess": 219
    },
    {
     "id": "carbon",
     "name": "Carbon",
-    "price": null
+    "price": null,
+    "guess": 179
    },
    {
     "id": "glitter",
     "name": "Glitter",
-    "price": null
+    "price": null,
+    "guess": 149
    },
    {
     "id": "card",
     "name": "Card holder",
-    "price": null
+    "price": null,
+    "guess": 189
    },
    {
     "id": "stand",
     "name": "Finger ring",
-    "price": null
+    "price": null,
+    "guess": 159
    },
    {
     "id": "wallet",
     "name": "Wallet",
-    "price": null
+    "price": null,
+    "guess": 219
    }
   ],
   "colors": [
@@ -2031,26 +2041,30 @@
     "Camo",
     "camo"
    ]
-  ]
+  ],
+  "extra": {
+   "print": 30,
+   "name": 50
+  }
  },
  "guards": [
   {
    "id": "clear",
    "name": "Clear",
    "line": "Bright and sharp, like nothing is there.",
-   "price": null
+   "price": 150
   },
   {
    "id": "matte",
    "name": "Matte",
    "line": "Less glare. Smooth under your thumb.",
-   "price": null
+   "price": 200
   },
   {
    "id": "privacy",
    "name": "Matte privacy",
    "line": "You see it. The person next to you does not.",
-   "price": null
+   "price": 250
   }
  ],
  "repairs": [
